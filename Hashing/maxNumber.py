@@ -8,7 +8,7 @@ for i in range(len(nums)):
     if nums[i] not in d:
         d[nums[i]]=1
 
-    else:
+    else: 
         d[nums[i]]+=1
 
 
