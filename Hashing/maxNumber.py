@@ -4,7 +4,7 @@ nums = [1, 2, 2, 3,3,3]
 d = {}
 
 
-for i in range(len(nums)):
+for i in range(len(nums)): 
     if nums[i] not in d:
         d[nums[i]]=1
 
