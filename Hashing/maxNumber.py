@@ -10,7 +10,7 @@ for i in range(len(nums)):
 
     else: 
         d[nums[i]]+=1
-
+ 
 
 maxi = 0
 
