@@ -18,7 +18,7 @@ for i in range(len(nums)):
     if d[nums[i]]>maxi:
         maxi = nums[i]
 
-
+ 
 
 
 print(maxi)
