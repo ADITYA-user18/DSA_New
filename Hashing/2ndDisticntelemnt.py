@@ -15,7 +15,7 @@ for i in range(len(arr)):
 first = 0
 second = 0
 for key in d:
-    if d[key]>first:
+    if d[key]>first: 
         second = first
         first = d[key]
 
