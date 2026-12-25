@@ -13,5 +13,5 @@ print(k)
 print(nums[:k])
 
   
-  
+   
  
