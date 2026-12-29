@@ -12,7 +12,7 @@ for i in range(len(nums)):
         d[nums[i]]+=1
  
  
-maxi = 0
+maxi = 0 
 
 for i in range(len(nums)): 
     if d[nums[i]]>maxi:
