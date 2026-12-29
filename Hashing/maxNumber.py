@@ -19,6 +19,6 @@ for i in range(len(nums)):
         maxi = nums[i] 
 
  
- 
+  
 
 print(maxi)
